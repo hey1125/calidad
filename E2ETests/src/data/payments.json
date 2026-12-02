@@ -1,0 +1,26 @@
+{
+  "invalidIbans": [
+    {
+      "id": "PAY-NEG-01",
+      "description": "IBAN incompleto",
+      "iban": "CR0501520100",
+      "expectedMessage": "IBAN inválido."
+    },
+    {
+      "id": "PAY-NEG-02",
+      "description": "IBAN de otro país",
+      "iban": "US05015201001026284066",
+      "expectedMessage": "IBAN inválido."
+    },
+    {
+      "id": "PAY-NEG-03",
+      "description": "IBAN vacío",
+      "iban": "",
+      "expectedMessage": "IBAN inválido."
+    }
+  ],
+  "validPayment": {
+    "iban": "CR05015201001026284066",
+    "promoLabel": "Comercio: Promo de prueba de rendimiento"
+  }
+}

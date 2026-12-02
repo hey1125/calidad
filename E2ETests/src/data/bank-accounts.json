@@ -1,0 +1,25 @@
+{
+  "invalidIbans": [
+    {
+      "id": "BANK-NEG-01",
+      "description": "IBAN con menos de 22 caracteres",
+      "iban": "CR05015201",
+      "expectedTitle": "IBAN inválido",
+      "expectedMessage": "Debe iniciar con 'CR' y contener 22 caracteres."
+    },
+    {
+      "id": "BANK-NEG-02",
+      "description": "IBAN que no empieza con CR",
+      "iban": "XX05015201001026284066",
+      "expectedTitle": "IBAN inválido",
+      "expectedMessage": "Debe iniciar con 'CR' y contener 22 caracteres."
+    },
+    {
+      "id": "BANK-NEG-03",
+      "description": "IBAN válido de un banco que no está registrado (código 999)",
+      "iban": "CR05099901001026284066",
+      "expectedTitle": "Entidad no encontrada",
+      "expectedMessage": "No se encontró entidad para el código: 999"
+    }
+  ]
+}

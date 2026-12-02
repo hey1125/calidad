@@ -1,0 +1,32 @@
+{
+  "expectedTotalPayments": 6,
+  "filters": [
+    {
+      "id": "DASH-FIL-01",
+      "description": "Tercer trimestre 2026 (julio a setiembre)",
+      "startDate": "2026-07-01",
+      "endDate": "2026-09-30",
+      "expectedCount": 2
+    },
+    {
+      "id": "DASH-FIL-02",
+      "description": "Marzo 2026",
+      "startDate": "2026-03-01",
+      "endDate": "2026-03-31",
+      "expectedCount": 1
+    },
+    {
+      "id": "DASH-FIL-03",
+      "description": "Año 2020, sin pagos",
+      "startDate": "2020-01-01",
+      "endDate": "2020-12-31",
+      "expectedCount": 0
+    }
+  ],
+  "invalidRange": {
+    "startDate": "2026-09-30",
+    "endDate": "2026-07-01",
+    "expectedTitle": "Fechas inválidas",
+    "expectedMessage": "La fecha inicial no puede ser mayor que la fecha final"
+  }
+}

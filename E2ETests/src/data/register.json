@@ -1,0 +1,70 @@
+{
+  "validBase": {
+    "cedula": "123456789",
+    "nombre": "Ana",
+    "apellido1": "Mora",
+    "apellido2": "Solís",
+    "telefono": "88887777",
+    "email": "ana.mora.e2e@example.com",
+    "password": "Clave#2026",
+    "fechaNacimiento": "1999-05-10"
+  },
+  "invalidCases": [
+    {
+      "id": "REG-NEG-01",
+      "description": "Cédula vacía",
+      "overrides": {
+        "cedula": ""
+      },
+      "expectedMessage": "La cédula es obligatoria"
+    },
+    {
+      "id": "REG-NEG-02",
+      "description": "Cédula con menos de 9 dígitos",
+      "overrides": {
+        "cedula": "12345"
+      },
+      "expectedMessage": "La cédula debe tener 9 dígitos numéricos"
+    },
+    {
+      "id": "REG-NEG-03",
+      "description": "Teléfono con menos de 8 dígitos",
+      "overrides": {
+        "telefono": "8888"
+      },
+      "expectedMessage": "El teléfono debe tener exactamente 8 dígitos"
+    },
+    {
+      "id": "REG-NEG-04",
+      "description": "Correo con formato inválido",
+      "overrides": {
+        "email": "ana.mora.sin.dominio"
+      },
+      "expectedMessage": "Ingrese un correo electrónico válido (ejemplo@dominio.com)"
+    },
+    {
+      "id": "REG-NEG-05",
+      "description": "Contraseña con menos de 8 caracteres",
+      "overrides": {
+        "password": "Ab#1"
+      },
+      "expectedMessage": "La contraseña debe tener al menos 8 caracteres"
+    },
+    {
+      "id": "REG-NEG-06",
+      "description": "Contraseña sin carácter especial",
+      "overrides": {
+        "password": "SoloLetras123"
+      },
+      "expectedMessage": "Debe contener letras, números y al menos un carácter especial"
+    },
+    {
+      "id": "REG-NEG-07",
+      "description": "Usuario menor de edad",
+      "overrides": {
+        "fechaNacimiento": "2015-01-01"
+      },
+      "expectedMessage": "Debe ser mayor de edad"
+    }
+  ]
+}

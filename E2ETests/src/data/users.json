@@ -1,0 +1,37 @@
+{
+  "endUser": {
+    "key": "usuario-final",
+    "description": "Usuario final activo (Esteban)",
+    "email": "ruizesteban@gmail.com",
+    "password": "Prueba123",
+    "nationalId": "111111111",
+    "firstName": "Esteban",
+    "fullName": "Esteban Ruiz",
+    "landingPath": "/User/Dashboard",
+    "landingHeading": "¡Hola Esteban Ruiz!"
+  },
+  "validLogins": [
+    {
+      "key": "usuario-final",
+      "description": "Usuario final activo llega a su panel",
+      "email": "ruizesteban@gmail.com",
+      "password": "Prueba123",
+      "nationalId": "111111111",
+      "firstName": "Esteban",
+      "fullName": "Esteban Ruiz",
+      "landingPath": "/User/Dashboard",
+      "landingHeading": "¡Hola Esteban Ruiz!"
+    },
+    {
+      "key": "administrador",
+      "description": "Administrador llega al panel de administración",
+      "email": "admin@billetico.com",
+      "password": "AdminDemo123!",
+      "nationalId": "222222222",
+      "firstName": "Admin",
+      "fullName": "Admin BilleTico",
+      "landingPath": "/Admin/Dashboard",
+      "landingHeading": "¡Bienvenido Admin!"
+    }
+  ]
+}

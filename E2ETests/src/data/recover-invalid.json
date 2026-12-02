@@ -1,0 +1,14 @@
+[
+  {
+    "id": "REC-NEG-01",
+    "description": "Correo vacío",
+    "email": "",
+    "expectedMessage": "El correo es obligatorio."
+  },
+  {
+    "id": "REC-NEG-02",
+    "description": "Correo con formato inválido",
+    "email": "esteban.sin.arroba",
+    "expectedMessage": "Ingresa un correo válido."
+  }
+]

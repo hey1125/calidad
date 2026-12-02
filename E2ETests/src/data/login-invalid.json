@@ -1,0 +1,23 @@
+[
+  {
+    "id": "LOGIN-NEG-01",
+    "description": "Contraseña incorrecta",
+    "email": "ruizesteban@gmail.com",
+    "password": "ClaveEquivocada1",
+    "expectedMessage": "Contraseña incorrecta."
+  },
+  {
+    "id": "LOGIN-NEG-02",
+    "description": "Correo no registrado",
+    "email": "nadie.registrado@example.com",
+    "password": "Prueba123",
+    "expectedMessage": "Correo no registrado."
+  },
+  {
+    "id": "LOGIN-NEG-03",
+    "description": "Campos vacíos",
+    "email": "",
+    "password": "",
+    "expectedMessage": "Correo no registrado."
+  }
+]
